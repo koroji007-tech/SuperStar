@@ -60,8 +60,8 @@ jobs:
           CHAOXING_COURSE_LIST: ${{ secrets.CHAOXING_COURSE_LIST }}
         run: >
           python main.py
-          -u 15238861686
-          -p wlk011013
+          -u 19137392896
+          -p skxjiayou666
           -l 266242950
           -s 2
           -j 2
