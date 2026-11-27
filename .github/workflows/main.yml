@@ -40,10 +40,10 @@ jobs:
         run: |
           cat > config.ini <<EOF
           [tiku]
-          provider=AI
-          endpoint=$TIKU_ENDPOINT
-          key=$TIKU_KEY
-          model=$TIKU_MODEL
+          provider=deepseek
+          endpoint=https://api.deepseek.com
+          key=sk-a049c0d17f6345eeb25d2b282392861d
+          model=deepseek-flash
           min_interval_seconds=5
           http_proxy=
           submit=true
