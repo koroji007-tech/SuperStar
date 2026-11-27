@@ -40,7 +40,7 @@ jobs:
         run: |
           cat > config.ini <<EOF
           [tiku]
-          provider=custom
+          provider=AI
           endpoint=https://api.deepseek.com
           key=sk-a049c0d17f6345eeb25d2b282392861d
           model=deepseek-flash
